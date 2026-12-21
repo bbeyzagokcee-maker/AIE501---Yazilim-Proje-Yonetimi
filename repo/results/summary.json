@@ -1,0 +1,142 @@
+{
+ "n": 120,
+ "n_severe": 45,
+ "median_R": 1.5857142857142859,
+ "mean_R": 1.9063723544973545,
+ "n_R_gt1": 97,
+ "n_gain_known": 64,
+ "n_loss": 15,
+ "loss_given_severe": 8,
+ "known_given_severe": 27,
+ "loss_given_nonsevere": 7,
+ "known_given_nonsevere": 37,
+ "fisher_loss_p": 0.3779393832617024,
+ "fisher_loss_or": 1.8045112781954886,
+ "n_features": 66,
+ "n_tests": 66,
+ "n_sig_p05": 11,
+ "n_sig_q10": 1,
+ "auc_rf": 0.7235555555555555,
+ "auc_rf_sd": 0.097512997269535,
+ "auc_lr": 0.6625185185185185,
+ "auc_lr_sd": 0.11716036633746595,
+ "auc_perm": 0.49188888888888893,
+ "early_warning_features": [
+  "Economic instability impact",
+  "Income satisfaction",
+  "Team continuity",
+  "Government policy impact",
+  "User resistance",
+  "Dedicated team members"
+ ],
+ "early_warning_auc_insample": 0.7776296296296296,
+ "auc_top6_lr_cv": 0.7333333333333333,
+ "exposed_n": 35,
+ "exposed_sev_rate": 0.5714285714285714,
+ "nonexposed_sev_rate": 0.29411764705882354,
+ "exposure_or": 3.2,
+ "exposure_or_ci": [
+  1.4150116128391073,
+  7.236689725432191
+ ],
+ "exposure_fisher_p": 0.006655765572926232,
+ "R_quantiles_exposed": {
+  "0.5": 2.0,
+  "0.8": 3.0,
+  "0.9": 4.0
+ },
+ "R_quantiles_nonexposed": {
+  "0.5": 1.5,
+  "0.8": 2.0,
+  "0.9": 2.5428571428571436
+ },
+ "sched_mod_exposed": {
+  "n_poor": 13,
+  "sev_poor": 0.6153846153846154,
+  "n_good": 22,
+  "sev_good": 0.5454545454545454,
+  "mwu_p": 0.44038172755101235
+ },
+ "sched_mod_nonexposed": {
+  "n_poor": 14,
+  "sev_poor": 0.5,
+  "n_good": 70,
+  "sev_good": 0.2571428571428571,
+  "mwu_p": 0.003765922672860073
+ },
+ "chain_rho": {
+  "Team continuity|R": [
+   0.17808229517946886,
+   0.052664582270138066
+  ],
+  "Users stability|R": [
+   0.27433964021033175,
+   0.0024279173160998186
+  ],
+  "Economic instability impact|Team continuity": [
+   0.30708118051841016,
+   0.0006813806998288495
+  ],
+  "Economic instability impact|Users stability": [
+   0.4307732650666652,
+   9.05064925896307e-07
+  ],
+  "Government policy impact|Economic instability impact": [
+   0.5777869861523471,
+   5.992054600939197e-12
+  ],
+  "Income satisfaction|Economic instability impact": [
+   0.16916278975024623,
+   0.06706503333360349
+  ]
+ },
+ "case_ids": [
+  5,
+  11,
+  32,
+  41,
+  54,
+  56,
+  89,
+  120
+ ],
+ "n_case_exposed": 5,
+ "score_top_quartile_sev_rate": 0.7333333333333333,
+ "score_rest_sev_rate": 0.25555555555555554,
+ "score_top_quartile_n": 30,
+ "sensitivity": [
+  {
+   "thr": 1.5,
+   "n_severe": 78,
+   "n_p05": 13,
+   "top": "Users stability",
+   "top_p": 0.005147707780813574,
+   "exposure_or": 2.25,
+   "exposure_p": 0.092984545973157,
+   "rf_auc": 0.7107916666666667
+  },
+  {
+   "thr": 2.0,
+   "n_severe": 45,
+   "n_p05": 11,
+   "top": "Economic instability impact",
+   "top_p": 0.0008671985340861577,
+   "exposure_or": 3.2,
+   "exposure_p": 0.006655765572926232,
+   "rf_auc": 0.7235555555555555
+  },
+  {
+   "thr": 3.0,
+   "n_severe": 19,
+   "n_p05": 10,
+   "top": "Economic instability impact",
+   "top_p": 0.00015888408149377823,
+   "exposure_or": 4.411458333333333,
+   "exposure_p": 0.005001736250838563,
+   "rf_auc": 0.7563690476190476
+  }
+ ],
+ "group_cv_auc_rf": 0.6831653216924114,
+ "group_cv_auc_lr": 0.62393190821906,
+ "n_orgs": 42
+}
